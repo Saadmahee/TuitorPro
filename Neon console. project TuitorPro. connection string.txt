@@ -1,0 +1,21 @@
+tuitionpro/                    ← Your repo (root level)
+│
+├── src/                       ← Upload this folder
+│   ├── app/
+│   ├── db/
+│   └── lib/
+│
+├── public/                    ← Upload this folder
+│   ├── manifest.json
+│   ├── icon-192.png
+│   └── icon-512.png
+│
+├── package.json               ← Upload this file
+├── package-lock.json          ← Upload this file
+├── tsconfig.json              ← Upload this file
+├── next.config.ts             ← Upload this file
+├── postcss.config.mjs         ← Upload this file
+├── eslint.config.mjs          ← Upload this file
+├── drizzle.config.json        ← Upload this file
+├── README.md                  ← Upload this file
+└── .env.example               ← Upload this file
